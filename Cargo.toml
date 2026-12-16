@@ -1,0 +1,17 @@
+[package]
+name = "friendly-id"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Slug generation, uniqueness and history shaped like the friendly_id gem."
+repository = "https://github.com/Bindles/friendly-id"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/friendly-id"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
+
+[dependencies]
+inflector = { git = "https://github.com/Bindles/inflector" }
+thiserror = { version = "2" }
