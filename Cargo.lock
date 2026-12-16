@@ -19,7 +19,7 @@ dependencies = [
 [[package]]
 name = "inflector"
 version = "0.1.0"
-source = "git+https://github.com/Bindles/inflector#132e42551cc85d9ce5429baf6db5303a2e43520f"
+source = "git+https://github.com/Bindles/inflector#1918c6524e2ec7ce468f0fd67435a3201c1b9e32"
 dependencies = [
  "deunicode",
 ]
